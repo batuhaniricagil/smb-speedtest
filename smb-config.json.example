@@ -1,0 +1,21 @@
+{
+  "nas": {
+    "ip": "192.168.1.100",
+    "share_name": "MyShare",
+    "username": "myuser",
+    "password": "mypassword",
+    "domain": "WORKGROUP"
+  },
+  "test_settings": {
+    "large_file_size_mb": 1024,
+    "small_file_size_mb": 10,
+    "small_file_count": 100,
+    "test_iterations": 3,
+    "mount_point": "/tmp/smb-speedtest"
+  },
+  "output": {
+    "verbose": false,
+    "show_progress": true,
+    "auto_close_delay_seconds": 5
+  }
+}

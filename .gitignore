@@ -1,0 +1,16 @@
+# Test records
+speedtestRecords/
+
+# macOS
+.DS_Store
+
+# Config with credentials (users should create their own)
+smb-config.json
+
+# Temporary files
+*.tmp
+/tmp/
+
+# IDE
+.vscode/
+.idea/
